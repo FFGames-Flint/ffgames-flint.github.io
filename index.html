@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,8 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FFGames Studio</title>
 
+<style>
+* {
+    box-sizing: border-box;
+}
 
-    
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111;
+    color: #fff;
 }
 
 header {
@@ -89,6 +96,10 @@ header p {
 }
 
 /* LIQUID ALIEN landscape screenshots */
+.liquid-screenshots img {
+    width: 320px;
+}
+
 .liquid-screenshots .screenshot-placeholder {
     width: 320px;
     aspect-ratio: 16 / 9;
@@ -106,6 +117,7 @@ header p {
 iframe {
     width: 100%;
     height: 420px;
+    border: none;
     border-radius: 12px;
     margin-top: 20px;
 }
@@ -145,18 +157,20 @@ iframe {
 
 footer {
     text-align: center;
-    padding: 40px;
+    padding: 40px 20px;
     border-top: 1px solid #222;
     color: #777;
 }
 
-a { color: #00c853; }
-
+a { 
+    color: #00c853; 
+}
 
 @media(max-width:768px){
     header h1 { font-size: 40px; }
     iframe { height: 250px; }
 
+    .liquid-screenshots img,
     .liquid-screenshots .screenshot-placeholder {
         width: 280px;
     }
@@ -167,6 +181,7 @@ a { color: #00c853; }
 .contact-title {
     font-size: 28px;
     margin-bottom: 15px;
+    color: #fff;
 }
 
 .contact-email {
@@ -207,7 +222,6 @@ a { color: #00c853; }
     border-color: #00c853;
     background: #171717;
 }
-
 </style>
 </head>
 
@@ -240,28 +254,28 @@ a { color: #00c853; }
         </p>
 
         <div class="screenshots liquid-screenshots">
-             <img src="images/Image Sequence_011_0164.jpg">
-            <img src="images/Image Sequence_018_0042.jpg">
-            <img src="images/Image Sequence_022_0135.jpg">
-            <img src="images/Image Sequence_027_1133.jpg">
-            <img src="images/Image Sequence_028_0095.jpg">
-            <img src="images/Image Sequence_028_0313.jpg">
-            <img src="images/Image Sequence_035_0048.jpg">
-            <img src="images/Image Sequence_037_0655.jpg">
+            <img src="images/Image Sequence_011_0164.jpg" alt="Liquid Alien Screenshot 1">
+            <img src="images/Image Sequence_018_0042.jpg" alt="Liquid Alien Screenshot 2">
+            <img src="images/Image Sequence_022_0135.jpg" alt="Liquid Alien Screenshot 3">
+            <img src="images/Image Sequence_027_1133.jpg" alt="Liquid Alien Screenshot 4">
+            <img src="images/Image Sequence_028_0095.jpg" alt="Liquid Alien Screenshot 5">
+            <img src="images/Image Sequence_028_0313.jpg" alt="Liquid Alien Screenshot 6">
+            <img src="images/Image Sequence_035_0048.jpg" alt="Liquid Alien Screenshot 7">
+            <img src="images/Image Sequence_037_0655.jpg" alt="Liquid Alien Screenshot 8">
         </div>
 
-       <iframe
-    src="https://www.youtube.com/embed/fiyOd6vlLMA"
-    title="LIQUID ALIEN: Platformer Gameplay"
-    allowfullscreen>
-</iframe>
+        <iframe
+            src="https://www.youtube.com/embed/fiyOd6vlLMA"
+            title="LIQUID ALIEN: Platformer Gameplay"
+            allowfullscreen>
+        </iframe>
 
-       <a class="button"
-   href="https://play.google.com/store/apps/details?id=com.ffgames.liquid.alien.platformer&hl=en"
-   target="_blank"
-   rel="noopener noreferrer">
-    Get it on Google Play
-</a>
+        <a class="button"
+           href="https://play.google.com/store/apps/details?id=com.ffgames.liquid.alien.platformer&hl=en"
+           target="_blank"
+           rel="noopener noreferrer">
+            Get it on Google Play
+        </a>
     </div>
 
     <!-- Archaeologist -->
@@ -270,22 +284,25 @@ a { color: #00c853; }
         <p>Restore ancient artifacts and explore historical locations piece by piece.</p>
 
         <div class="screenshots">
-            <img src="images/Ar_Creatives_Portrait_A.jpg">
-            <img src="images/Ar_Creatives_Portrait_B.jpg">
-            <img src="images/Ar_Creatives_Portrait_E.jpg">
-            <img src="images/Ar_Creatives_Portrait_F.jpg"> 
-            <img src="images/Image Sequence_067_0000_.jpg">
-            <img src="images/Image Sequence_070_0000_.jpg">
-            <img src="images/Image Sequence_071_0001_.jpg">
+            <img src="images/Ar_Creatives_Portrait_A.jpg" alt="Archaeologist Restorer Screenshot 1">
+            <img src="images/Ar_Creatives_Portrait_B.jpg" alt="Archaeologist Restorer Screenshot 2">
+            <img src="images/Ar_Creatives_Portrait_E.jpg" alt="Archaeologist Restorer Screenshot 3">
+            <img src="images/Ar_Creatives_Portrait_F.jpg" alt="Archaeologist Restorer Screenshot 4"> 
+            <img src="images/Image Sequence_067_0000_.jpg" alt="Archaeologist Restorer Screenshot 5">
+            <img src="images/Image Sequence_070_0000_.jpg" alt="Archaeologist Restorer Screenshot 6">
+            <img src="images/Image Sequence_071_0001_.jpg" alt="Archaeologist Restorer Screenshot 7">
         </div>
 
         <iframe
-    src="https://www.youtube.com/embed/YFnJVLSKwmI"
-    title="Archaeologist - Restorer Gameplay"
-    allowfullscreen>
-</iframe>
+            src="https://www.youtube.com/embed/YFnJVLSKwmI"
+            title="Archaeologist - Restorer Gameplay"
+            allowfullscreen>
+        </iframe>
 
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.FFGames.ArchaeologistRestorer" target="_blank">
+        <a class="button" 
+           href="https://play.google.com/store/apps/details?id=com.FFGames.ArchaeologistRestorer" 
+           target="_blank" 
+           rel="noopener noreferrer">
             Get it on Google Play
         </a>
     </div>
@@ -296,23 +313,29 @@ a { color: #00c853; }
         <p>Relaxing 3D puzzle experience where broken objects come back to life.</p>
 
         <div class="screenshots">
-            <img src="images/Puzzle_3D_Game_screen_22.png">
-            <img src="images/Puzzle_3D_Game_screen_23.png">
-            <img src="images/Puzzle_3D_Game_screen_24.png">
-            <img src="images/Puzzle_3D_Game_screen_25.png"> 
-            <img src="images/Puzzle_3D_Game_screen_26.png">
-            <img src="images/Puzzle_3D_Game_screen_27.png">
+            <img src="images/Puzzle_3D_Game_screen_22.png" alt="Puzzle 3D Screenshot 1">
+            <img src="images/Puzzle_3D_Game_screen_23.png" alt="Puzzle 3D Screenshot 2">
+            <img src="images/Puzzle_3D_Game_screen_24.png" alt="Puzzle 3D Screenshot 3">
+            <img src="images/Puzzle_3D_Game_screen_25.png" alt="Puzzle 3D Screenshot 4"> 
+            <img src="images/Puzzle_3D_Game_screen_26.png" alt="Puzzle 3D Screenshot 5">
+            <img src="images/Puzzle_3D_Game_screen_27.png" alt="Puzzle 3D Screenshot 6">
         </div>
 
-        <iframe src="https://www.youtube.com/embed/9-w4JHHKa34?si=YB1hTSPkNjcceh1c" allowfullscreen></iframe>
+        <iframe 
+            src="https://www.youtube.com/embed/9-w4JHHKa34?si=YB1hTSPkNjcceh1c" 
+            title="PUZZLE 3D: Restorer Gameplay"
+            allowfullscreen>
+        </iframe>
 
-        <a class="button" href="https://play.google.com/store/apps/details?id=com.FFGames.Puzzle3DGame" target="_blank">
+        <a class="button" 
+           href="https://play.google.com/store/apps/details?id=com.FFGames.Puzzle3DGame" 
+           target="_blank" 
+           rel="noopener noreferrer">
             Get it on Google Play
         </a>
     </div>
 
 </section>
-
 
 <footer>
     <h2 class="contact-title">Contact Us</h2>
@@ -320,44 +343,36 @@ a { color: #00c853; }
     <p>Have a question or want to collaborate?</p>
 
     <a class="contact-email"
-       href="mailto:ffamilygames.company@gmail.com>
+       href="mailto:ffamilygames.company@gmail.com">
         ✉ Email FFGames Studio
     </a>
 
     <h3>Follow Us</h3>
 
     <div class="social-links">
-
-        <a href="YOUR_LINKEDIN_URL"
-           target="_blank" rel="noopener noreferrer">
+        <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener noreferrer">
             LinkedIn
         </a>
 
-        <a href="YOUR_INSTAGRAM_URL"
-           target="_blank" rel="noopener noreferrer">
+        <a href="YOUR_INSTAGRAM_URL" target="_blank" rel="noopener noreferrer">
             Instagram
         </a>
 
-        <a href="YOUR_FACEBOOK_URL"
-           target="_blank" rel="noopener noreferrer">
+        <a href="YOUR_FACEBOOK_URL" target="_blank" rel="noopener noreferrer">
             Facebook
         </a>
 
-        <a href="YOUR_TIKTOK_URL"
-           target="_blank" rel="noopener noreferrer">
+        <a href="YOUR_TIKTOK_URL" target="_blank" rel="noopener noreferrer">
             TikTok
         </a>
 
-        <a href="YOUR_YOUTUBE_URL"
-           target="_blank" rel="noopener noreferrer">
+        <a href="YOUR_YOUTUBE_URL" target="_blank" rel="noopener noreferrer">
             YouTube
         </a>
 
-        <a href="YOUR_REDDIT_URL"
-           target="_blank" rel="noopener noreferrer">
+        <a href="YOUR_REDDIT_URL" target="_blank" rel="noopener noreferrer">
             Reddit
         </a>
-
     </div>
 
     <p>
@@ -367,7 +382,5 @@ a { color: #00c853; }
     <p>© 2026 FFGames Studio. All rights reserved.</p>
 </footer>
 
-
 </body>
 </html>
-```
